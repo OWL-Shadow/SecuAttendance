@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.shape.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="attendance.ui.AdminDashboardController"
+            styleClass="root-pane"
+            stylesheets="@AdminDashboard.css">
+
+    <!-- ===== LEFT SIDEBAR ===== -->
+    <left>
+        <VBox styleClass="sidebar" prefWidth="220" spacing="4">
+            <padding><Insets top="0" bottom="0" left="0" right="0"/></padding>
+
+            <!-- Logo -->
+            <HBox styleClass="sidebar-logo" alignment="CENTER_LEFT" spacing="10">
+                <padding><Insets top="24" bottom="20" left="20" right="20"/></padding>
+                <Rectangle width="30" height="30" arcWidth="8" arcHeight="8" styleClass="logo-icon"/>
+                <Label text="NSCS ADMIN" styleClass="logo-text"/>
+            </HBox>
+
+            <!-- User info -->
+            <HBox styleClass="sidebar-user" alignment="CENTER_LEFT" spacing="10">
+                <padding><Insets left="16" right="16" top="0" bottom="16"/></padding>
+                <Circle radius="18" styleClass="avatar-circle"/>
+                <VBox spacing="2">
+                    <Label fx:id="userNameLabel" text="Admin" styleClass="user-name"/>
+                    <Label text="Administrator" styleClass="user-role"/>
+                </VBox>
+            </HBox>
+
+            <Separator styleClass="sidebar-separator"/>
+
+            <!-- Navigation -->
+            <VBox spacing="2" styleClass="nav-section">
+                <padding><Insets top="12" left="12" right="12" bottom="4"/></padding>
+                <Button fx:id="navDashboard"      text="📊  Dashboard"        styleClass="nav-btn" maxWidth="Infinity" onAction="#showDashboard"/>
+                <Button fx:id="navStudents"       text="👥  Students"         styleClass="nav-btn" maxWidth="Infinity" onAction="#showStudents"/>
+                <Button fx:id="navAttendance"     text="📋  Attendance"       styleClass="nav-btn" maxWidth="Infinity" onAction="#showAttendance"/>
+                <Button fx:id="navExcluded"       text="🚫  Excluded"         styleClass="nav-btn" maxWidth="Infinity" onAction="#showExcluded"/>
+                <Button fx:id="navAlmost"         text="⚠️  Almost Excluded"  styleClass="nav-btn" maxWidth="Infinity" onAction="#showAlmostExcluded"/>
+                <Button fx:id="navJustifications" text="📝  Justifications"   styleClass="nav-btn" maxWidth="Infinity" onAction="#showJustifications"/>
+                <Button fx:id="navTimetable"      text="🗓️  Timetable"       styleClass="nav-btn" maxWidth="Infinity" onAction="#showTimetable"/>
+                <Button fx:id="navStatistics"     text="📈  Statistics"       styleClass="nav-btn" maxWidth="Infinity" onAction="#showStatistics"/>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="🚪  Sign Out" styleClass="logout-btn" maxWidth="Infinity" onAction="#handleLogout">
+                <VBox.margin><Insets left="12" right="12" bottom="20"/></VBox.margin>
+            </Button>
+        </VBox>
+    </left>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <center>
+        <StackPane fx:id="contentStack">
+            <!-- All panels are built programmatically in the controller -->
+        </StackPane>
+    </center>
+</BorderPane>

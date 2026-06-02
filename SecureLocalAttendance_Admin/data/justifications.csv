@@ -1,0 +1,6 @@
+id,studentId,courseId,date,reason,status,adminComment,submittedDate
+J001,2024108,CS201,2026-04-14,Medical appointment - doctor certificate attached,pending,,2026-04-15
+J002,2024103,CS203,2026-04-13,Family emergency,accepted,Verified with parent,2026-04-14
+J003,2024210,NS301,2026-04-15,Sick leave,refused,No documentation provided,2026-04-16
+J004,2024105,CS202,2026-04-16,Transport strike,pending,,2026-04-17
+J005,2024201,NS304,2026-04-14,Hospital visit,accepted,Medical certificate verified,2026-04-15

@@ -1,0 +1,12 @@
+{
+  "systemName": "Secure Attendance System",
+  "security": {
+    "biometricThreshold": 0.85,
+    "maxLatencyMs": 50,
+    "verifyMacAddress": true
+  },
+  "attendance": {
+    "lateThresholdMinutes": 15,
+    "sessionDurationMinutes": 120
+  }
+}

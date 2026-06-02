@@ -1,0 +1,20 @@
+userId,fullName,email,department,groupName,academicYear,totalAbsences,enrolledCourses
+2024101,Mehdi Larbi,m.larbi@enscs.dz,Cyber Security,Cyber-A,2,3,CS201;CS202;CS203;CS204
+2024103,Rayan Hamdi,r.hamdi@enscs.dz,Cyber Security,Cyber-A,2,7,CS201;CS202;CS203;CS204
+2024104,Sofia Belkacem,s.belkacem@enscs.dz,Cyber Security,Cyber-A,2,1,CS201;CS202;CS203;CS204
+2024105,Omar Fellah,o.fellah@enscs.dz,Cyber Security,Cyber-A,2,4,CS201;CS202;CS203;CS204
+2024106,Chaima Boukhtima,c.boukhtima@enscs.dz,Cyber Security,Cyber-A,2,0,CS201;CS202;CS203;CS204
+2024107,Adam Mesbah,a.mesbah@enscs.dz,Cyber Security,Cyber-A,2,2,CS201;CS202;CS203;CS204
+2024108,Lina Gheziel,l.gheziel@enscs.dz,Cyber Security,Cyber-A,2,6,CS201;CS202;CS203;CS204
+2024109,Yacine Djemai,y.djemai@enscs.dz,Cyber Security,Cyber-A,2,0,CS201;CS202;CS203;CS204
+2024110,Mona Seghir,m.seghir@enscs.dz,Cyber Security,Cyber-A,2,5,CS201;CS202;CS203;CS204
+2024201,Ilyas Boudiaf,i.boudiaf@enscs.dz,Network Security,Net-B,3,8,NS301;NS302;NS303;NS304;NS305;NS306
+2024202,Hana Saadi,h.saadi@enscs.dz,Network Security,Net-B,3,0,NS301;NS302;NS303;NS304;NS305;NS306
+2024203,Cyrine Touati,c.touati@enscs.dz,Network Security,Net-B,3,3,NS301;NS302;NS303;NS304;NS305;NS306
+2024204,Amine Guettaf,a.guettaf@enscs.dz,Network Security,Net-B,3,1,NS301;NS302;NS303;NS304;NS305;NS306
+2024205,Salima Nebti,s.nebti@enscs.dz,Network Security,Net-B,3,6,NS301;NS302;NS303;NS304;NS305;NS306
+2024206,Skander Benaissa,s.benaissa@enscs.dz,Network Security,Net-B,3,0,NS301;NS302;NS303;NS304;NS305;NS306
+2024207,Dorra Mellah,d.mellah@enscs.dz,Network Security,Net-B,3,2,NS301;NS302;NS303;NS304;NS305;NS306
+2024208,Wassim Benyahia,w.benyahia@enscs.dz,Network Security,Net-B,3,4,NS301;NS302;NS303;NS304;NS305;NS306
+2024209,Mariem Guesmi,m.guesmi@enscs.dz,Network Security,Net-B,3,0,NS301;NS302;NS303;NS304;NS305;NS306
+2024210,Ziad Henchiri,z.henchiri@enscs.dz,Network Security,Net-B,3,9,NS301;NS302;NS303;NS304;NS305;NS306

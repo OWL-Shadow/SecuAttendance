@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<BorderPane styleClass="main-container" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="attendance.ui.KioskController">
+    <top>
+        <HBox alignment="CENTER" spacing="10" styleClass="header-bar">
+            <Label text="Facial Authentication Protocol" styleClass="header-label"/>
+        </HBox>
+    </top>
+    <center>
+        <VBox alignment="CENTER" spacing="20">
+            <StackPane styleClass="camera-frame, cyber-border" prefWidth="400" prefHeight="300">
+                <ImageView fx:id="cameraView" fitWidth="400" fitHeight="300" preserveRatio="true"/>
+            </StackPane>
+            <Label fx:id="statusLabel" text="Align Face Within Frame" styleClass="status-label"/>
+        </VBox>
+    </center>
+    <bottom>
+        <HBox alignment="CENTER" spacing="20" styleClass="footer-bar">
+            <Button fx:id="captureBtn" text="Capture Face" onAction="#captureFace" styleClass="primary-button"/>
+            <Button text="Cancel Request" onAction="#cancelCheckIn" styleClass="secondary-button"/>
+        </HBox>
+    </bottom>
+</BorderPane>

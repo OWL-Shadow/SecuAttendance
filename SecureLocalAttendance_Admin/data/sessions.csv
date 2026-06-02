@@ -1,0 +1,27 @@
+sessionId,courseId,dayOfWeek,startTime,endTime,room,year,group
+S001,CS201,Monday,08:00,10:00,Room A101,2,Cyber-A
+S002,CS202,Monday,10:00,12:00,Room A102,2,Cyber-A
+S003,CS203,Tuesday,08:00,10:00,Room A103,2,Cyber-A
+S004,CS204,Tuesday,10:00,12:00,Room Lab204,2,Cyber-A
+S005,CS201,Wednesday,08:00,10:00,Room A101,2,Cyber-A
+S006,CS202,Wednesday,10:00,12:00,Room A102,2,Cyber-A
+S007,CS203,Thursday,08:00,10:00,Room A103,2,Cyber-A
+S008,CS204,Thursday,10:00,12:00,Room Lab204,2,Cyber-A
+S009,NS301,Monday,08:00,10:00,Room B201,3,Net-B
+S010,NS302,Monday,10:00,12:00,Room B202,3,Net-B
+S011,NS303,Tuesday,08:00,10:00,Room B203,3,Net-B
+S012,NS304,Tuesday,10:00,12:00,Room Lab301,3,Net-B
+S013,NS301,Wednesday,08:00,10:00,Room B201,3,Net-B
+S014,NS302,Wednesday,10:00,12:00,Room B202,3,Net-B
+S015,NS303,Thursday,08:00,10:00,Room B203,3,Net-B
+S016,NS304,Thursday,10:00,12:00,Room Lab301,3,Net-B
+S101,CS201,Sunday,00:30,18:00,Room A101,2,Cyber-A
+S102,CS202,Sunday,00:30,18:00,Room A102,2,Cyber-A
+S103,CS203,Sunday,00:30,18:00,Room A103,2,Cyber-A
+S104,CS204,Sunday,00:30,18:00,Room Lab204,2,Cyber-A
+S105,NS301,Sunday,00:30,18:00,Room B201,3,Net-B
+S106,NS302,Sunday,00:30,18:00,Room B202,3,Net-B
+S107,NS303,Sunday,00:30,18:00,Room B203,3,Net-B
+S108,NS304,Sunday,00:30,18:00,Room Lab301,3,Net-B
+S109,NS305,Sunday,00:30,18:00,Room B203,3,Net-B
+S110,NS306,Sunday,00:30,18:00,Room Lab204,3,Net-B

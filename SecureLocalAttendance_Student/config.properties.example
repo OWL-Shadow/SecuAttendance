@@ -1,0 +1,14 @@
+# SecureLocalAttendance - Student Client Configuration
+# Copy this file to config.properties and adjust values for your deployment
+
+# Server URL — set this to the Admin server's IP address and port
+# Example: http://192.168.1.100:7777
+server.url=http://localhost:7777
+
+# Network security settings
+# Comma-separated list of allowed subnet prefixes
+network.allowed_subnets=192.168.1.
+# Comma-separated list of allowed MAC OUI prefixes (leave empty to skip MAC check)
+network.allowed_mac_ouis=
+# Maximum network latency in milliseconds
+network.max_latency_ms=50

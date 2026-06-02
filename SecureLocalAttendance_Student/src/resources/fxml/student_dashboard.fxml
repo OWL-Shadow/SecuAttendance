@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.shape.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="attendance.ui.StudentDashboard"
+            styleClass="root-pane"
+            stylesheets="@../css/studentdash.css">
+
+    <!-- ===== SIDEBAR ===== -->
+    <left>
+        <VBox styleClass="sidebar" prefWidth="220" spacing="4">
+
+            <!-- Brand -->
+            <HBox styleClass="sidebar-logo" alignment="CENTER_LEFT" spacing="10">
+                <padding><Insets top="24" bottom="20" left="20" right="20"/></padding>
+                <Rectangle width="30" height="30" arcWidth="8" arcHeight="8" styleClass="logo-icon"/>
+                <Label text="ACADEMIC PORTAL" styleClass="logo-text"/>
+            </HBox>
+
+            <!-- User info -->
+            <HBox styleClass="sidebar-user" alignment="CENTER_LEFT" spacing="10">
+                <padding><Insets left="16" right="16" top="0" bottom="16"/></padding>
+                <Circle radius="18" styleClass="avatar-circle"/>
+                <VBox spacing="2">
+                    <Label fx:id="userNameLabel" text="Student Name" styleClass="user-name"/>
+                    <Label fx:id="groupLabel"    text="Group"        styleClass="user-role"/>
+                </VBox>
+            </HBox>
+
+            <Separator styleClass="sidebar-separator"/>
+
+            <!-- Navigation -->
+            <VBox spacing="4" styleClass="nav-section">
+                <padding><Insets top="12" left="12" right="12" bottom="4"/></padding>
+
+                <Button text="🏠  Overview"            styleClass="nav-btn" maxWidth="Infinity" onAction="#showCheckIn"/>
+                <Button text="✅  Check-In"            styleClass="nav-btn" maxWidth="Infinity" onAction="#showCheckIn"/>
+                <Button text="📋  My Absences"         styleClass="nav-btn" maxWidth="Infinity" onAction="#showAbsence"/>
+                <Button text="📝  Submit Justification" styleClass="nav-btn" maxWidth="Infinity" onAction="#showJustify"/>
+                <Button text="📷  Enroll My Face"      styleClass="nav-btn" maxWidth="Infinity" onAction="#enrollFace"/>
+            </VBox>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="Logout" styleClass="logout-btn" maxWidth="Infinity" onAction="#handleLogout">
+                <VBox.margin><Insets left="12" right="12" bottom="20"/></VBox.margin>
+            </Button>
+        </VBox>
+    </left>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <center>
+        <VBox styleClass="content-area" spacing="0">
+
+            <!-- Top bar -->
+            <HBox styleClass="topbar" alignment="CENTER_LEFT" spacing="12">
+                <padding><Insets top="0" left="24" right="24" bottom="0"/></padding>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Label fx:id="dateTimeLabel" styleClass="topbar-date" text=""/>
+                <Circle radius="16" styleClass="topbar-avatar"/>
+            </HBox>
+
+            <!-- Page header -->
+            <VBox styleClass="page-header">
+                <padding><Insets left="32" right="32" top="20" bottom="20"/></padding>
+                <HBox alignment="CENTER_LEFT" spacing="24">
+                    <VBox HBox.hgrow="ALWAYS" spacing="4">
+                        <Label text="Attendance Dashboard" styleClass="page-title"/>
+                        <Label text="Manage your attendance and justifications" styleClass="page-subtitle"/>
+                    </VBox>
+
+                    <!-- Stats chips -->
+                    <HBox spacing="16" alignment="CENTER_RIGHT">
+                        <VBox styleClass="stat-chip" alignment="CENTER" spacing="2">
+                            <Label text="Total Absences"         styleClass="stat-label"/>
+                            <Label fx:id="totalAbsencesLabel" text="0" styleClass="stat-value"/>
+                        </VBox>
+                    </HBox>
+                </HBox>
+            </VBox>
+
+            <!-- Dynamic content area -->
+            <ScrollPane fitToWidth="true" styleClass="content-scroll" VBox.vgrow="ALWAYS">
+                <VBox fx:id="contentBox" spacing="12" styleClass="class-list-box">
+                    <padding><Insets top="24" left="32" right="32" bottom="32"/></padding>
+                </VBox>
+            </ScrollPane>
+
+        </VBox>
+    </center>
+</BorderPane>

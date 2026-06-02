@@ -1,0 +1,11 @@
+courseId,courseName,instructor,schedule,room,targetGroup
+CS201,Network Security Basics,Dr. Nouara Khelif,Sun 00:30-18:00,Room A101,Cyber-A
+CS202,Cryptography Fundamentals,Dr. Samir Belkacem,Sun 00:30-18:00,Room A102,Cyber-A
+CS203,Cyber Defense,Dr. Leila Mansouri,Sun 00:30-18:00,Room A103,Cyber-A
+CS204,Ethical Hacking Lab,Dr. Reda Zenati,Sun 00:30-18:00,Room Lab204,Cyber-A
+NS301,Advanced Network Security,Dr. Karim Idir,Sun 00:30-18:00,Room B201,Net-B
+NS302,Firewall & IDS,Dr. Nadia Cherif,Sun 00:30-18:00,Room B202,Net-B
+NS303,Cloud Security,Dr. Hichem Guedi,Sun 00:30-18:00,Room B203,Net-B
+NS304,Penetration Testing,Tech. Yacine Ouali,Sun 00:30-18:00,Room Lab301,Net-B
+NS305,Wireless Security,Dr. Samir Belkacem,Sun 00:30-18:00,Room B203,Net-B
+NS306,IoT Security Lab,Dr. Nadia Cherif,Sun 00:30-18:00,Room Lab204,Net-B

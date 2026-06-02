@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<VBox spacing="20" alignment="CENTER" styleClass="main-container" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="attendance.ui.LoginController">
+    <Label text="ENSCS Cyber Defense Lab" styleClass="title-label"/>
+    <Label text="Secure Check-In System" styleClass="subtitle-label"/>
+    
+    <VBox spacing="10" maxWidth="300" alignment="CENTER">
+        <TextField fx:id="userIdField" promptText="Enter Student or Admin ID" styleClass="input-field"/>
+        <PasswordField fx:id="passwordField" promptText="Enter Password" styleClass="input-field"/>
+        <Button text="Access Terminal" onAction="#handleLogin" styleClass="primary-button" maxWidth="Infinity"/>
+        <Label fx:id="errorLabel" styleClass="error-label" textFill="RED"/>
+    </VBox>
+</VBox>
