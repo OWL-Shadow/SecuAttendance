@@ -1,0 +1,27 @@
+# Build artifacts
+target/
+*.class
+*.jar
+*.war
+
+# IDE files
+.metals/
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Sensitive data (generated at runtime)
+data/passwords.csv
+data/faces/
+data/reports/
+*.fvec
+
+# Auto-generated tool files
+.github/java-upgrade/
+
+# Deployment-specific config (use config.properties.example as template)
+config.properties
